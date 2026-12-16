@@ -1,6 +1,6 @@
 ![MeterGraph](https://raw.githubusercontent.com/metergraph/.github/main/profile/cover.png)
 
-## Would a cheaper model pass your evals?
+## find the intelligence hiding in your traces
 
 Start with one request. The customer asked for five items. A cheaper model returned six. Both answers parse as JSON. A quantity check tells you whether the change is safe.
 
@@ -9,12 +9,10 @@ Start with one request. The customer asked for five items. A cheaper model retur
 ### Start with MeterGraph CLI
 
 ```sh
-git clone https://github.com/metergraph/cli.git
-cd cli
-npm run demo
+npx --yes metergraph-cli@0.3.0 demo
 ```
 
-Use Node 22 or newer. The saved responses run offline after checkout. No provider credentials required.
+Use Node 22 or newer. The saved responses run offline after installation. No provider credentials required.
 
 [Build an eval from a trace export](https://github.com/metergraph/cli/blob/main/docs/local.md#build-an-eval-from-your-own-traces) · [Train a billing classifier](https://github.com/metergraph/cli/tree/main/examples/billing)
 
